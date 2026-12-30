@@ -34,3 +34,7 @@ Start-Process $exe -ArgumentList "`"$target`"" -WorkingDirectory $dir -WindowSty
 ## Поиск по коду
 
 `kb code search alt-copy-paste "<!Space"` находит обработчик смены языка. Файл `.ignore` ограничивает текстовый индекс скриптами AutoHotkey в корне проекта.
+
+## Лицензия
+
+[MIT](LICENSE)
